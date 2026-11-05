@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "日记/2026-08-22.md",
+                "file": "英语/听写/How Reading Rewires Your Brain.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-08-22"
+              "title": "How Reading Rewires Your Brain"
             }
           }
         ]
@@ -51,7 +51,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -88,8 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "26c61be5ac7b056a",
@@ -180,7 +181,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:创建新数据库": false,
+      "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -193,8 +194,11 @@
   },
   "active": "5d75b24fa02a121e",
   "lastOpenFiles": [
-    "知识库/01 社会科学/自我理解/目标.md",
     "日记/2026-08-22.md",
+    "英语/听写/How Reading Rewires Your Brain.md",
+    "英语/听写",
+    "英语",
+    "知识库/01 社会科学/自我理解/目标.md",
     "日记/2026-01-03.md",
     "读书笔记/Gap Selling/00 Gap Selling.md",
     "读书笔记/Mastery/00 Mastery.md",
@@ -219,15 +223,12 @@
     "日记/2025-11-03.md",
     "日记/2025-11-04.md",
     "日记/2025-11-26.md",
-    "日记/2025-12-13.md",
     "日本語の日記",
     "读书笔记/Bring Yourself",
     "2025-08-19.base",
     "读书笔记/Tiny Experiments",
     "读书笔记/嫌われる勇気",
     "知识库/10 生意/学科定义",
-    "知识库/10 生意/个人理解",
-    "知识库/10 生意",
-    "未命名 1.base"
+    "知识库/10 生意/个人理解"
   ]
 }
