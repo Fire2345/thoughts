@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "724170e068b3ac72",
+        "id": "7649c9bd8cdfaab4",
         "type": "tabs",
         "children": [
           {
-            "id": "5d75b24fa02a121e",
+            "id": "676a2e798d3d3402",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -154,6 +154,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "英语/听写/How Reading Rewires Your Brain.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,10 +193,13 @@
       "markdown-importer:打开 Markdown 格式转换器": false
     }
   },
-  "active": "5d75b24fa02a121e",
+  "active": "6e6b476f46405473",
   "lastOpenFiles": [
-    "日记/2026-08-22.md",
+    "日记/2026-11-05.md",
+    "未命名 1.base",
+    "未命名.base",
     "英语/听写/How Reading Rewires Your Brain.md",
+    "日记/2026-08-22.md",
     "英语/听写",
     "英语",
     "知识库/01 社会科学/自我理解/目标.md",
@@ -222,13 +226,10 @@
     "日记/2025-10-30.md",
     "日记/2025-11-03.md",
     "日记/2025-11-04.md",
-    "日记/2025-11-26.md",
     "日本語の日記",
     "读书笔记/Bring Yourself",
     "2025-08-19.base",
     "读书笔记/Tiny Experiments",
-    "读书笔记/嫌われる勇気",
-    "知识库/10 生意/学科定义",
-    "知识库/10 生意/个人理解"
+    "读书笔记/嫌われる勇気"
   ]
 }
