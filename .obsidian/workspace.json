@@ -164,7 +164,7 @@
             }
           },
           {
-            "id": "6e6b476f46405473",
+            "id": "980fe689a35ef0a5",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -189,16 +189,15 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "obsidian-git:Open Git source control": false,
-      "markdown-importer:打开 Markdown 格式转换器": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6e6b476f46405473",
+  "active": "9a5159b43831a9d2",
   "lastOpenFiles": [
-    "日记/2026-11-05.md",
     "未命名 1.base",
     "未命名.base",
     "英语/听写/How Reading Rewires Your Brain.md",
+    "日记/2026-11-05.md",
     "日记/2026-08-22.md",
     "英语/听写",
     "英语",
@@ -225,7 +224,6 @@
     "日记/2025-10-29.md",
     "日记/2025-10-30.md",
     "日记/2025-11-03.md",
-    "日记/2025-11-04.md",
     "日本語の日記",
     "读书笔记/Bring Yourself",
     "2025-08-19.base",
