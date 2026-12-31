@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "7649c9bd8cdfaab4",
+        "id": "99b8cd006144b7a6",
         "type": "tabs",
         "children": [
           {
-            "id": "676a2e798d3d3402",
+            "id": "c54b1e69dcbfcc0e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "英语/听写/How Reading Rewires Your Brain.md",
+                "file": "日记/2026-12-31.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "How Reading Rewires Your Brain"
+              "title": "2026-12-31"
             }
           }
         ]
@@ -65,7 +65,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "平效",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -154,7 +154,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "英语/听写/How Reading Rewires Your Brain.md",
+                "file": "日记/2026-12-31.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -192,11 +192,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9a5159b43831a9d2",
+  "active": "c54b1e69dcbfcc0e",
   "lastOpenFiles": [
-    "未命名 1.base",
     "未命名.base",
+    "日记/2026-12-31.md",
+    "file:C:/Users/Jiang/Desktop/贩卖员日语面试题.md",
     "英语/听写/How Reading Rewires Your Brain.md",
+    "英语/听写/Are You Drinking Enough Water.md",
+    "未命名 1.base",
     "日记/2026-11-05.md",
     "日记/2026-08-22.md",
     "英语/听写",
@@ -221,9 +224,6 @@
     "日记/2025-09-17.md",
     "日记/2025-10-01.md",
     "日记/2025-10-17.md",
-    "日记/2025-10-29.md",
-    "日记/2025-10-30.md",
-    "日记/2025-11-03.md",
     "日本語の日記",
     "读书笔记/Bring Yourself",
     "2025-08-19.base",
